@@ -109,18 +109,9 @@
           >
             <IconsSustainability />
           </SectionValuesCard>
-
+          
           <SectionValuesCard
-            key="Transparency"
-            title="Transparency"
-            description="We conduct our business with the highest standards of integrity, ensuring transparency, honesty, and fairness in all our dealings with customers, partners, and stakeholders."
-          >
-            <IconsTransparency />
-          </SectionValuesCard>
-        </div>
-
-        <div class="flex flex-col gap-10 md:w-4/12 lg:w-3/12">
-          <SectionValuesCard
+            class=" md:hidden"
             key="Unity"
             title="Unity"
             description="We believe in the power of partnerships and work closely with governments, businesses, and communities to promote the adoption of Electric Vehicles (EV) and sustainable mobility solutions."
@@ -129,23 +120,69 @@
           </SectionValuesCard>
 
           <SectionValuesCard
+          class="hidden md:flex"
+            key="Transparency"
+            title="Transparency"
+            description="We conduct our business with the highest standards of integrity, ensuring transparency, honesty, and fairness in all our dealings with customers, partners, and stakeholders."
+          >
+            <IconsTransparency />
+          </SectionValuesCard>
+          
+        </div>
+
+        <div class="flex flex-col gap-10 md:w-4/12 lg:w-3/12">
+          <SectionValuesCard
+            class="hidden md:flex"
+            key="Unity"
+            title="Unity"
+            description="We believe in the power of partnerships and work closely with governments, businesses, and communities to promote the adoption of Electric Vehicles (EV) and sustainable mobility solutions."
+          >
+            <IconsUnity />
+          </SectionValuesCard>
+
+          <SectionValuesCard
+          class=" md:hidden"
+            key="Safety"
+            title="Safety"
+            description="Safety is a top priority in all our operations. We ensure that our Electric Vehicles (EV) and services meet the highest safety standards to protect our customers and the communities we serve."
+          >
+            <IconsSafety />
+          </SectionValuesCard>
+
+          <SectionValuesCard
+          class="flex md:hidden"
+            key="Transparency"
+            title="Transparency"
+            description="We conduct our business with the highest standards of integrity, ensuring transparency, honesty, and fairness in all our dealings with customers, partners, and stakeholders."
+          >
+            <IconsTransparency />
+          </SectionValuesCard>
+          
+          
+
+          <SectionValuesCard
             key="Adaptability"
             title="Adaptability"
             description="We are agile and responsive to the dynamic needs of the market. Our ability to adapt quickly to changing circumstances enables us to stay ahead and provide relevant and effective solutions."
           >
             <IconsAdaptation />
           </SectionValuesCard>
-          <SectionValuesCard
+
+           <SectionValuesCard
+          class="hidden md:flex"
             key="Nurturing"
             title="Nurturing"
             description="Our customers are at the heart of everything we do. We are committed to understanding their needs and delivering exceptional service and products that exceed their expectations."
           >
             <IconsNurturing />
           </SectionValuesCard>
+          
         </div>
 
         <div class="flex flex-col gap-10 md:w-4/12 lg:w-3/12">
+          
           <SectionValuesCard
+          class="hidden md:flex"
             key="Safety"
             title="Safety"
             description="Safety is a top priority in all our operations. We ensure that our Electric Vehicles (EV) and services meet the highest safety standards to protect our customers and the communities we serve."
@@ -159,6 +196,15 @@
             description="We believe in continuous improvement and embrace cutting-edge technologies to provide state-of-the-art Electric Vehicles (EV) solutions. Our goal is to lead the market with forward-thinking ideas and advanced mobility solutions."
           >
             <IconsInnovation />
+          </SectionValuesCard>
+
+          <SectionValuesCard
+          class="flex md:hidden"
+            key="Nurturing"
+            title="Nurturing"
+            description="Our customers are at the heart of everything we do. We are committed to understanding their needs and delivering exceptional service and products that exceed their expectations."
+          >
+            <IconsNurturing />
           </SectionValuesCard>
         </div>
       </div>
