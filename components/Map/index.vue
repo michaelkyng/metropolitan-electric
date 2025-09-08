@@ -23,9 +23,9 @@
             <PhoneIcon class="size-5 text-gray-600" />
           </div>
           <NuxtLink
-            to="tel:+2349041595102"
+            to="tel:+2348126630682"
             class="border-b-2 border-b-black hover:border-b-[#113912] text-sm hover:text-[#113912] font-semibold"
-            >+234
+            >+2348126630682
           </NuxtLink>
         </span>
         <span class="flex gap-2.5 items-center">
